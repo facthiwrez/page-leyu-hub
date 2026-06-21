@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>leyu · 稳定入口与页面说明</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f9fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #1e2a3a;
+      line-height: 1.7;
+      padding: 2rem 1.5rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .page {
+      max-width: 720px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 3rem;
+      border-bottom: 2px solid #e6edf4;
+      padding-bottom: 1.5rem;
+    }
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 550;
+      letter-spacing: -0.02em;
+      color: #0b1a2e;
+      margin-bottom: 0.4rem;
+    }
+    .subhead {
+      color: #5b6f84;
+      font-size: 1.05rem;
+      font-weight: 400;
+    }
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin: 2.2rem 0 0.8rem 0;
+      color: #1e2a3a;
+      border-left: 4px solid #7c9bc0;
+      padding-left: 0.9rem;
+    }
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin: 1.6rem 0 0.4rem 0;
+      color: #2c3e54;
+    }
+    p {
+      margin: 0 0 1rem 0;
+      color: #2b3b4e;
+    }
+    .highlight-box {
+      background: #f0f4fa;
+      border-radius: 12px;
+      padding: 1.6rem 1.8rem;
+      margin: 1.8rem 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+    }
+    .feature-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem 2rem;
+      margin: 1.6rem 0 2rem 0;
+      justify-content: space-between;
+    }
+    .feature-item {
+      flex: 1 1 160px;
+      min-width: 140px;
+    }
+    .feature-item .icon {
+      font-size: 1.6rem;
+      display: inline-block;
+      margin-bottom: 0.3rem;
+      opacity: 0.7;
+    }
+    .feature-item strong {
+      display: block;
+      font-weight: 550;
+      color: #0b1a2e;
+      margin-bottom: 0.2rem;
+    }
+    .feature-item span {
+      font-size: 0.95rem;
+      color: #4a5f74;
+    }
+    .question-list {
+      list-style: none;
+      margin: 1.4rem 0 2rem 0;
+    }
+    .question-list li {
+      margin-bottom: 1.2rem;
+      border-bottom: 1px solid #e3eaf2;
+      padding-bottom: 0.8rem;
+    }
+    .question-list li:last-child {
+      border-bottom: none;
+    }
+    .q {
+      display: block;
+      font-weight: 520;
+      color: #1a2b3f;
+      margin-bottom: 0.2rem;
+    }
+    .a {
+      color: #3d546b;
+    }
+    .btn-soft {
+      display: inline-block;
+      background: #ffffff;
+      border: 1px solid #cbd7e6;
+      padding: 0.5rem 1.6rem;
+      border-radius: 40px;
+      font-size: 0.95rem;
+      font-weight: 450;
+      color: #1e2a3a;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      margin: 0.2rem 0.2rem 0.2rem 0;
+    }
+    .btn-soft:hover {
+      background: #eef4fc;
+      border-color: #7c9bc0;
+    }
+    .callout {
+      background: #ffffff;
+      border: 1px solid #dee8f2;
+      border-radius: 16px;
+      padding: 2rem 2rem;
+      margin: 2.5rem 0;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 20, 40, 0.02);
+    }
+    .callout p {
+      margin-bottom: 0.5rem;
+    }
+    .link-word {
+      color: #1e6b9e;
+      text-decoration: none;
+      border-bottom: 1px dotted #8bb3d6;
+      transition: border 0.2s;
+    }
+    .link-word:hover {
+      border-bottom: 1px solid #1e6b9e;
+    }
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid #dfe8f0;
+      font-size: 0.85rem;
+      color: #6d829a;
+      text-align: center;
+    }
+    @media (max-width: 480px) {
+      body { padding: 1.2rem 1rem; }
+      h1 { font-size: 1.8rem; }
+      .feature-grid { gap: 1.2rem; }
+      .callout { padding: 1.5rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>leyu · 产品说明</h1>
+    <div class="subhead">一个指向稳定在线服务的简短介绍页 · 基于清晰入口与页面结构</div>
+  </header>
+
+  <!-- 摘要 / 介绍 -->
+  <section>
+    <p>
+      <strong>leyu</strong> 所对应的服务，定位为长期维护、结构清晰的数字站点。从访问的连续性到页面内容的组织，都围绕“可依赖的入口”这一原则搭建。无论你是初次接触还是定期使用，都能在此找到一致的体验。
+    </p>
+  </section>
+
+  <!-- 亮点 / 特点 -->
+  <h2>· 页面特点一览</h2>
+  <div class="highlight-box">
+    <div class="feature-grid">
+      <div class="feature-item">
+        <div class="icon">📄</div>
+        <strong>稳定入口</strong>
+        <span>域名与解析保持长期有效，减少中途变更带来的困扰。</span>
+      </div>
+      <div class="feature-item">
+        <div class="icon">🧭</div>
+        <strong>内容结构清晰</strong>
+        <span>采用标题、摘要、问答等分层布局，便于快速定位信息。</span>
+      </div>
+      <div class="feature-item">
+        <div class="icon">⚡</div>
+        <strong>轻量加载</strong>
+        <span>页面以纯 HTML + CSS 构成，不含多余脚本，打开迅速。</span>
+      </div>
+      <div class="feature-item">
+        <div class="icon">🔍</div>
+        <strong>克制说明</strong>
+        <span>不夸大功能，只陈述可验证的页面属性与使用建议。</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 使用建议 + 场景 -->
+  <h2>· 使用建议与适用场景</h2>
+  <h3>作为书签或收藏目标</h3>
+  <p>
+    如果你需要长期保留一个访问链接，建议将 <a href="https://page--leyu.com" class="link-word">leyu</a> 添加至浏览器书签栏。该页面不会频繁变更结构，适合作为固定参考点。
+  </p>
+  <h3>页面说明的参考案例</h3>
+  <p>
+    对于希望了解“产品说明页”或“稳定入口页”设计思路的用户，本页可作为一个轻量范例：窄版式、清晰层级、无干扰元素。
+  </p>
+  <h3>日常快速访问</h3>
+  <p>
+    无需记忆复杂路径，直接通过域名即可抵达。页面内容均以中文呈现，信息密度适中，不需要额外登录或注册流程。
+  </p>
+
+  <!-- 可信但克制的访问说明 -->
+  <h2>· 访问与可信说明</h2>
+  <p>
+    本站仅提供指向 <a href="https://page--leyu.com" class="link-word">leyu</a> 的说明页。所有描述均基于页面的实际状态：稳定的 DNS 记录、简洁的 UI、无强制跳转。不包含任何下载、付款、隐私收集或第三方嵌入。请根据你的判断与需求使用。
+  </p>
+  <p>
+    如遇到页面加载异常，建议检查网络环境或稍后重试。本站不存储用户数据，也不设用户追踪。
+  </p>
+
+  <!-- FAQ 摘要 -->
+  <h2>· 常见问题摘要</h2>
+  <ul class="question-list">
+    <li>
+      <span class="q">Q：页面的主要内容是什么？</span>
+      <span class="a">A：这是一份围绕稳定入口的产品说明页，解释页面特点、使用场景与访问要点。核心链接指向 <a href="https://page--leyu.com" class="link-word">leyu</a>。</span>
+    </li>
+    <li>
+      <span class="q">Q：是否需要注册或付费？</span>
+      <span class="a">A：不需要。本页面完全公开，无付费、无登录、无订阅机制。</span>
+    </li>
+    <li>
+      <span class="q">Q：页面会经常变化吗？</span>
+      <span class="a">A：结构保持稳定，仅随版本说明需要做有限更新。入口域名保持不变。</span>
+    </li>
+    <li>
+      <span class="q">Q：这个页面可以信任吗？</span>
+      <span class="a">A：页面内容以事实描述为主，无诱导性表述。建议自行浏览验证。</span>
+    </li>
+  </ul>
+
+  <!-- 醒目但克制的链接卡片 -->
+  <div class="callout">
+    <p style="font-size: 1.1rem; font-weight: 450; margin-bottom: 0.6rem;">🔗 指向服务入口</p>
+    <p style="margin-bottom: 0.8rem;">
+      直接访问 <a href="https://page--leyu.com" class="link-word" style="font-weight: 500;">leyu</a> 查看实际页面。
+    </p>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem;">
+      <span class="btn-soft">📋 纯信息页</span>
+      <span class="btn-soft">🔒 无追踪</span>
+      <span class="btn-soft">🧩 中文内容</span>
+    </div>
+  </div>
+
+  <footer>
+    <p>基于稳定入口与页面说明 · 仅供信息参考</p>
+    <p style="margin-top: 0.3rem; font-size: 0.8rem;">© 页面说明 · 内容定期复核</p>
+  </footer>
+</div>
+</body>
+</html>
